@@ -1,0 +1,10 @@
+httpx
+tenacity>=8.2.0
+python-dotenv>=1.0.0
+openai>=1.30.0
+streamlit>=1.35.0
+pandas>=2.0.0
+numpy>=1.26.0
+scikit-learn>=1.4.0
+thefuzz[speedup]>=0.22.0
+rich>=13.9.4

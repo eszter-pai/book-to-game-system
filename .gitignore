@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+data/*.json
+data/*.db
+*.egg-info/
+.DS_Store
+PLAN.md
